@@ -1,0 +1,27 @@
+name: Update mirror feed
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch and transform feed
+        run: python3 scripts/update-feed.py
+      - name: Commit if changed
+        run: |
+          git config user.name "owlmuse-feed-bot"
+          git config user.email "owl0923@gmail.com"
+          git add feed.xml
+          git diff --cached --quiet || git commit -m "Update mirror feed"
+          git push
