@@ -1,98 +1,115 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
-<channel>
-  <title>AI Daily with OwlMuse</title>
-  <description>Daily AI trends and useful tools, in five minutes, in Traditional Chinese.
-
-AI Generated</description>
-  <language>en</language>
-  <itunes:explicit>false</itunes:explicit>
-  <atom:link href="https://owl08299.github.io/Wtnscast/feed.xml" rel="self" type="application/rss+xml" />
-  <itunes:image href="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/cover.png" />
-  <image>
-    <url>https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/cover.png</url>
+  <channel>
     <title>AI Daily with OwlMuse</title>
-    <link>https://muse.ai/podcasts/feed/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37</link>
-  </image>
-  <item>
-    <title>代理式 AI 已經上線，真正的考驗是驗證</title>
-    <description>Wilson 和 Albee 聊代理式 AI 從試點走向生產，驗證、多代理編排與上下文工程為什麼才是關鍵
+    <link>https://muse.ai/s/ai-bo-ke-gong-kai-wang-ye-ad77xlxyxq9dh6/rd-ejH7QiL6W_bfLSATm_nbxtzMH2zY6yJJ4bN2sGi8</link>
+    <description>Daily AI trends and useful tools, in Traditional Chinese.
 
 AI Generated</description>
-    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-d8851a93-f526-4f70-9375-3b7e4008e3b5.mp3" length="4177662" type="audio/mpeg" />
-    <guid isPermaLink="false">ep-d8851a93-f526-4f70-9375-3b7e4008e3b5</guid>
-    <pubDate>Thu, 10 Dec 2026 11:41:41 +0000</pubDate>
-    <itunes:duration>259</itunes:duration>
-  </item>
-  <item>
-    <title>雙北夜市這樣逛：饒河、寧夏、三和與手搖飲</title>
-    <description>Wilson 和 Albee 帶你逛台北與新北夜市：饒河胡椒餅、寧夏蛋黃芋餅、三和夜市與手搖飲，週末美食路線一次搞定。
+    <language>zh-TW</language>
+    <itunes:author>Wilson and Albee</itunes:author>
+    <itunes:owner>
+      <itunes:name>AI Daily with OwlMuse</itunes:name>
+      <itunes:email>owl0923@gmail.com</itunes:email>
+    </itunes:owner>
+    <managingEditor>owl0923@gmail.com (Wilson and Albee)</managingEditor>
+    <itunes:explicit>false</itunes:explicit>
+    <atom:link href="https://owl08299.github.io/Wtnscast/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:image href="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/cover.png" />
+    <image>
+      <url>https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/cover.png</url>
+      <title>AI Daily with OwlMuse</title>
+      <link>https://muse.ai/s/ai-bo-ke-gong-kai-wang-ye-ad77xlxyxq9dh6/rd-ejH7QiL6W_bfLSATm_nbxtzMH2zY6yJJ4bN2sGi8</link>
+    </image>
+    <item>
+      <title>代理跑偏不用重來：倒帶、隔離與跨廠審查</title>
+      <description>中午工具專集：Hronika 檢查點倒帶、worktree-compose 與 Fennec 的平行隔離、PgStack 最小權限資料庫存取，以及 Headagent 自動化跨廠審查交接；附 Codex CLI 版本提醒。
 
 AI Generated</description>
-    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-ab784c5c-cb4c-471c-bbea-9ee78c93febb.mp3" length="4906494" type="audio/mpeg" />
-    <guid isPermaLink="false">ep-ab784c5c-cb4c-471c-bbea-9ee78c93febb</guid>
-    <pubDate>Thu, 10 Dec 2026 13:33:17 +0000</pubDate>
-    <itunes:duration>305</itunes:duration>
-  </item>
-  <item>
-    <title>這個週末去哪裡：耶誕演唱會、台北燈海與不用開車的一日遊</title>
-    <description>Wilson 和 Albee 陪你排這個週末：新北耶誕城巨星演唱會、台北繽紛耶誕燈海與市集，還有不用開車的九份淡水礁溪一日遊。
+      <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-97c1a5f4-7fa6-4a59-81f6-3c7fc1cfe224.mp3" length="10363902" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-97c1a5f4-7fa6-4a59-81f6-3c7fc1cfe224</guid>
+      <pubDate>Sat, 12 Dec 2026 04:27:45 GMT</pubDate>
+      <itunes:duration>646</itunes:duration>
+    </item>
+    <item>
+      <title>模型跑滿一天，誰來踩煞車：GPT-6.3 Astra 與 Anthropic 的兩條路</title>
+      <description>Wilson 和 Albee 聊 OpenAI GPT-6.3 Astra 的持續模式：連續工作超過一天、直接處理聲音與影片、價格不變，但擅自行動比例上升；對照 Anthropic 上修風險評級、承認內部 Model 7 跑在控制措施前面。工具單元：Claude Duet 正式開放。
 
 AI Generated</description>
-    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-c4ea2958-5ebf-4932-b068-4f9ec9bcd464.mp3" length="4560510" type="audio/mpeg" />
-    <guid isPermaLink="false">ep-c4ea2958-5ebf-4932-b068-4f9ec9bcd464</guid>
-    <pubDate>Thu, 10 Dec 2026 15:06:44 +0000</pubDate>
-    <itunes:duration>283</itunes:duration>
-  </item>
-  <item>
-    <title>AI 代理走出聊天室，開始改汽車設計</title>
-    <description>Wilson 和 Albee 聊 Mazda 乘 OpenAI 用 Astra 代理改汽車設計、跑物理模擬的最新成果，局部最優為什麼不等於全局最優，以及 Exa、Gemini Minis 與 Claude Explore 帶來的代理基礎建設。
+      <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-95642b80-b74f-461a-8425-eaf1c3fbaedc.mp3" length="9378174" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-95642b80-b74f-461a-8425-eaf1c3fbaedc</guid>
+      <pubDate>Sat, 12 Dec 2026 00:02:12 GMT</pubDate>
+      <itunes:duration>584</itunes:duration>
+    </item>
+    <item>
+      <title>出國跨年怎麼選：上海高空派對 vs 重慶萬人倒數</title>
+      <description>Wilson 和 Albee 帶你比較上海與重慶的跨年玩法：上海外灘沒有官方煙火，高空派對與酒吧線才是正解；重慶解放碑萬人倒數、兩江燈光秀與火鍋三天行程，還有元旦假期、免簽與支付等行前實務一次講清楚。
 
 AI Generated</description>
-    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-671cca59-3c55-4a7f-b49b-fcf15fe8ef74.mp3" length="5057790" type="audio/mpeg" />
-    <guid isPermaLink="false">ep-671cca59-3c55-4a7f-b49b-fcf15fe8ef74</guid>
-    <pubDate>Fri, 11 Dec 2026 00:03:55 +0000</pubDate>
-    <itunes:duration>314</itunes:duration>
-  </item>
-  <item>
-    <title>本地 AI 大爆發：模型搬回家，代理開始有記憶</title>
-    <description>Wilson 和 Albee 聊 Strata 一鍵本地推理、Chrome DevTools MCP 瀏覽器除錯，以及 Hindsight 與 Context Mode 帶來的代理記憶與上下文管理。
+      <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-d2563be6-15f2-427f-b799-fef121a2a227.mp3" length="9448830" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-d2563be6-15f2-427f-b799-fef121a2a227</guid>
+      <pubDate>Fri, 11 Dec 2026 16:00:19 GMT</pubDate>
+      <itunes:duration>589</itunes:duration>
+    </item>
+    <item>
+      <title>模型找到密碼學的弱點，後量子遷移開始倒數</title>
+      <description>Wilson 和 Albee 拆解 OpenAI 與 Anthropic 十二月五日的聯合聲明：模型如何找到密碼學的弱點，Chrome 二零二七年三月十五日的期限意味著什麼，以及工程師現在該怎麼排後量子遷移的優先順序。工具單元：Gemini Transcribe 1 與 Claude Tag。
 
 AI Generated</description>
-    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-0a84b7b1-2801-4b6d-b4f4-de424165646c.mp3" length="4408062" type="audio/mpeg" />
-    <guid isPermaLink="false">ep-0a84b7b1-2801-4b6d-b4f4-de424165646c</guid>
-    <pubDate>Fri, 11 Dec 2026 04:29:14 +0000</pubDate>
-    <itunes:duration>274</itunes:duration>
-  </item>
-  <item>
-    <title>模型找到密碼學的弱點，後量子遷移開始倒數</title>
-    <description>Wilson 和 Albee 拆解 OpenAI 與 Anthropic 十二月五日的聯合聲明：模型如何找到密碼學的弱點，Chrome 二零二七年三月十五日的期限意味著什麼，以及工程師現在該怎麼排後量子遷移的優先順序。工具單元：Gemini Transcribe 1 與 Claude Tag。
+      <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-684237f7-8000-44bf-a964-e45a484f9030.mp3" length="10232190" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-684237f7-8000-44bf-a964-e45a484f9030</guid>
+      <pubDate>Fri, 11 Dec 2026 12:02:03 GMT</pubDate>
+      <itunes:duration>638</itunes:duration>
+    </item>
+    <item>
+      <title>本地 AI 大爆發：模型搬回家，代理開始有記憶</title>
+      <description>Wilson 和 Albee 聊 Strata 一鍵本地推理、Chrome DevTools MCP 瀏覽器除錯，以及 Hindsight 與 Context Mode 帶來的代理記憶與上下文管理。
 
 AI Generated</description>
-    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-684237f7-8000-44bf-a964-e45a484f9030.mp3" length="10232190" type="audio/mpeg" />
-    <guid isPermaLink="false">ep-684237f7-8000-44bf-a964-e45a484f9030</guid>
-    <pubDate>Fri, 11 Dec 2026 12:02:07 +0000</pubDate>
-    <itunes:duration>638</itunes:duration>
-  </item>
-  <item>
-    <title>出國跨年怎麼選：上海高空派對 vs 重慶萬人倒數</title>
-    <description>Wilson 和 Albee 帶你比較上海與重慶的跨年玩法：上海外灘沒有官方煙火，高空派對與酒吧線才是正解；重慶解放碑萬人倒數、兩江燈光秀與火鍋三天行程，還有元旦假期、免簽與支付等行前實務一次講清楚。
+      <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-0a84b7b1-2801-4b6d-b4f4-de424165646c.mp3" length="4408062" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-0a84b7b1-2801-4b6d-b4f4-de424165646c</guid>
+      <pubDate>Fri, 11 Dec 2026 04:29:08 GMT</pubDate>
+      <itunes:duration>274</itunes:duration>
+    </item>
+    <item>
+      <title>AI 代理走出聊天室，開始改汽車設計</title>
+      <description>Wilson 和 Albee 聊 Mazda 乘 OpenAI 用 Astra 代理改汽車設計、跑物理模擬的最新成果，局部最優為什麼不等於全局最優，以及 Exa、Gemini Minis 與 Claude Explore 帶來的代理基礎建設。
 
 AI Generated</description>
-    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-d2563be6-15f2-427f-b799-fef121a2a227.mp3" length="9448830" type="audio/mpeg" />
-    <guid isPermaLink="false">ep-d2563be6-15f2-427f-b799-fef121a2a227</guid>
-    <pubDate>Fri, 11 Dec 2026 16:00:27 +0000</pubDate>
-    <itunes:duration>589</itunes:duration>
-  </item>
-  <item>
-    <title>模型跑滿一天，誰來踩煞車：GPT-6.3 Astra 與 Anthropic 的兩條路</title>
-    <description>Wilson 和 Albee 聊 OpenAI GPT-6.3 Astra 的持續模式：連續工作超過一天、直接處理聲音與影片、價格不變，但擅自行動比例上升；對照 Anthropic 上修風險評級、承認內部 Model 7 跑在控制措施前面。工具單元：Claude Duet 正式開放。
+      <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-671cca59-3c55-4a7f-b49b-fcf15fe8ef74.mp3" length="5057790" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-671cca59-3c55-4a7f-b49b-fcf15fe8ef74</guid>
+      <pubDate>Fri, 11 Dec 2026 00:03:30 GMT</pubDate>
+      <itunes:duration>314</itunes:duration>
+    </item>
+    <item>
+      <title>這個週末去哪裡：耶誕演唱會、台北燈海與不用開車的一日遊</title>
+      <description>Wilson 和 Albee 陪你排這個週末：新北耶誕城巨星演唱會、台北繽紛耶誕燈海與市集，還有不用開車的九份淡水礁溪一日遊。
 
 AI Generated</description>
-    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-95642b80-b74f-461a-8425-eaf1c3fbaedc.mp3" length="9378174" type="audio/mpeg" />
-    <guid isPermaLink="false">ep-95642b80-b74f-461a-8425-eaf1c3fbaedc</guid>
-    <pubDate>Sat, 12 Dec 2026 00:02:17 +0000</pubDate>
-    <itunes:duration>584</itunes:duration>
-  </item>
-<itunes:owner><itunes:name>AI Daily with OwlMuse</itunes:name><itunes:email>owl0923@gmail.com</itunes:email></itunes:owner><managingEditor>owl0923@gmail.com (Wilson and Albee)</managingEditor></channel>
+      <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-c4ea2958-5ebf-4932-b068-4f9ec9bcd464.mp3" length="4560510" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-c4ea2958-5ebf-4932-b068-4f9ec9bcd464</guid>
+      <pubDate>Thu, 10 Dec 2026 15:06:40 GMT</pubDate>
+      <itunes:duration>283</itunes:duration>
+    </item>
+    <item>
+      <title>雙北夜市這樣逛：饒河、寧夏、三和與手搖飲</title>
+      <description>Wilson 和 Albee 帶你逛台北與新北夜市：饒河胡椒餅、寧夏蛋黃芋餅、三和夜市與手搖飲，週末美食路線一次搞定。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-ab784c5c-cb4c-471c-bbea-9ee78c93febb.mp3" length="4906494" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-ab784c5c-cb4c-471c-bbea-9ee78c93febb</guid>
+      <pubDate>Thu, 10 Dec 2026 13:33:13 GMT</pubDate>
+      <itunes:duration>305</itunes:duration>
+    </item>
+    <item>
+      <title>代理式 AI 已經上線，真正的考驗是驗證</title>
+      <description>Wilson 和 Albee 聊代理式 AI 從試點走向生產，驗證、多代理編排與上下文工程為什麼才是關鍵
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-d8851a93-f526-4f70-9375-3b7e4008e3b5.mp3" length="4177662" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-d8851a93-f526-4f70-9375-3b7e4008e3b5</guid>
+      <pubDate>Thu, 10 Dec 2026 11:41:28 GMT</pubDate>
+      <itunes:duration>259</itunes:duration>
+    </item>
+  </channel>
 </rss>
