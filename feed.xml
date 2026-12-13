@@ -22,6 +22,16 @@ AI Generated</description>
       <link>https://muse.ai/s/ai-bo-ke-gong-kai-wang-ye-ad77xlxyxq9dh6/rd-ejH7QiL6W_bfLSATm_nbxtzMH2zY6yJJ4bN2sGi8</link>
     </image>
     <item>
+      <title>模型變成設定值：Google 的代理開始跑 Claude，Copilot 逐輪換模型</title>
+      <description>早上趨勢快訊：Google Gemini agent 全球推出並開放管理員啟用 Claude 模型、GitHub Copilot Fusion 正式上線逐輪路由模型，加上 OpenAI、Microsoft、NVIDIA 與 Notion 的 Interoperable Context 上下文可攜倡議。Wilson 與 Albee 談模型從選型決策變成執行期路由後，工程師要管的路由政策、可觀測性與上下文資產；工具單元實測 Copilot Fusion 與語音轉文字新選擇。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-1b584729-a822-4bbb-a66e-e9aa088a739a.mp3" length="10247550" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-1b584729-a822-4bbb-a66e-e9aa088a739a</guid>
+      <pubDate>Sun, 13 Dec 2026 23:03:47 GMT</pubDate>
+      <itunes:duration>639</itunes:duration>
+    </item>
+    <item>
       <title>不用每句話都叫大模型：決策模型把代理成本砍四成</title>
       <description>晚間深度拆解：GitHub Copilot 決策模型公開預覽、Cloudflare Clef 2 開源權重，加上 LangChain 內部代理 Robin 用決策模型路由把成本砍百分之四十二的實測。Wilson 與 Albee 談判斷如何從提示詞搬出來，變成有型別、有門檻、可量測的控制面；結尾附 Colab MCP 與 LangGraph 串流介面棄用提醒。
 
