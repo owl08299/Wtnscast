@@ -22,6 +22,17 @@ AI Generated</description>
       <link>https://muse.ai/s/ai-bo-ke-gong-kai-wang-ye-ad77xlxyxq9dh6/rd-ejH7QiL6W_bfLSATm_nbxtzMH2zY6yJJ4bN2sGi8</link>
     </image>
     <item>
+      <title>別只給答案，給證據：Vigilo、Dust 與瀏覽器本地生成</title>
+      <description>午間工具專集：CERT-EU 的 Vigilo 讓資安代理每個發現都附證據與複測，Sandflow 的 Dust 把三維物件寫成可編輯程式，Hugging Face 的 Diffusers.js 讓擴散模型在瀏覽器本地跑並用種子與 Python 對照。Wilson 與 Albee 談工具競爭如何從模型聰明移向產物可驗收。
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-7addcd2b-0544-4945-a802-9a68989f5e80.mp3" length="10427492" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-7addcd2b-0544-4945-a802-9a68989f5e80</guid>
+      <pubDate>Wed, 16 Dec 2026 03:33:00 GMT</pubDate>
+      <itunes:duration>650</itunes:duration>
+      <itunes:image href="https://owl08299.github.io/Wtnscast/cover.png?v=20261215" />
+    </item>
+    <item>
       <title>四萬三千個代理上班後，入口與核准變成新戰場</title>
       <description>早晨趨勢快訊：Anthropic 內部約四萬三千個代理同時工作、英國監管要求 WhatsApp 對競爭代理開放、Nubank 讓外部助理連銀行但每筆付款都要人核准。Wilson 與 Albee 談代理規模放大後，任務切分、入口權限與核准流程如何成為新的工程重點，並介紹 Devin Outcomes 的目標加預算模式。
 
