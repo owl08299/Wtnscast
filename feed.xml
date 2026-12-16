@@ -254,5 +254,15 @@ AI Generated</description>
     <pubDate>Wed, 16 Dec 2026 11:04:33 +0000</pubDate>
     <itunes:duration>623</itunes:duration>
   </item>
+  <item>
+    <title>不寫一個字，只給機率：決策模型變成代理的新一層</title>
+    <description>晨間趨勢快訊：Google Gemini Decision 2 與 NVIDIA Nemotron 3.5 Decision 同日登場，決策模型不生成文字、只對選項回傳機率。Wilson 與 Albee 談雲端多模態介面與開放權重自架的取捨、機率校準的陷阱、選項集與棄權升級的設計；工具單元附 Anthropic 官方 Rust SDK 公開測試版。
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-76ff8bce-c45a-483f-a406-0aecee89c12d.mp3" length="9395300" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-76ff8bce-c45a-483f-a406-0aecee89c12d</guid>
+    <pubDate>Wed, 16 Dec 2026 23:04:03 +0000</pubDate>
+    <itunes:duration>585</itunes:duration>
+  </item>
 <itunes:owner><itunes:name>AI Daily with OwlMuse</itunes:name><itunes:email>owl0923@gmail.com</itunes:email></itunes:owner><managingEditor>owl0923@gmail.com (Wilson and Albee)</managingEditor></channel>
 </rss>
