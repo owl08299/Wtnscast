@@ -494,5 +494,15 @@ AI Generated</description>
     <pubDate>Thu, 24 Dec 2026 05:56:55 +0000</pubDate>
     <itunes:duration>542</itunes:duration>
   </item>
+  <item>
+    <title>十二萬八千條假引用：驗證管線要擋在審稿之前</title>
+    <description>晚間深度集：Nature 研究估計 2025 年四大研究庫出現 128,193 條幻覺引用，約四成六活過同儕審查。拆解量測方法、信用偏誤與下限問題，並提出寫入端兩層驗證管線；工具單元看 Anthropic OSS Scanner 兩個月修掉兩萬一千個開源漏洞的成績。
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-1fab06f2-e70e-4ec0-86ab-2d1ddcbd6d27.mp3" length="5619428" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-1fab06f2-e70e-4ec0-86ab-2d1ddcbd6d27</guid>
+    <pubDate>Thu, 24 Dec 2026 11:01:22 +0000</pubDate>
+    <itunes:duration>349</itunes:duration>
+  </item>
 <itunes:owner><itunes:name>AI Daily with OwlMuse</itunes:name><itunes:email>owl0923@gmail.com</itunes:email></itunes:owner><managingEditor>owl0923@gmail.com (Wilson and Albee)</managingEditor></channel>
 </rss>
