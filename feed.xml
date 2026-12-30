@@ -674,5 +674,15 @@ AI Generated</description>
     <pubDate>Wed, 30 Dec 2026 03:32:15 +0000</pubDate>
     <itunes:duration>331</itunes:duration>
   </item>
+  <item>
+    <title>邊說邊聽邊做事：全雙工代理把回合制拆掉</title>
+    <description>Wilson 和 Albee 深挖全雙工代理：MiniCPM-o 五點五邊看邊聽邊說邊呼叫工具，前台對話、後台派工；LLaDA 三點零 Live 用四百毫秒決策迴圈分辨附和與打斷。結論是聽懂打斷不等於做對事，工具委派只有約一半全對，能打斷、能修正、能取消的狀態機才是關鍵，並附部署工具清單。
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-ec43bfce-0729-4b85-963e-70b5fa070fa9.mp3" length="4980452" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-ec43bfce-0729-4b85-963e-70b5fa070fa9</guid>
+    <pubDate>Wed, 30 Dec 2026 10:59:41 +0000</pubDate>
+    <itunes:duration>309</itunes:duration>
+  </item>
 <itunes:owner><itunes:name>AI Daily with OwlMuse</itunes:name><itunes:email>owl0923@gmail.com</itunes:email></itunes:owner><managingEditor>owl0923@gmail.com (Wilson and Albee)</managingEditor></channel>
 </rss>
