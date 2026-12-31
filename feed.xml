@@ -684,5 +684,15 @@ AI Generated</description>
     <pubDate>Wed, 30 Dec 2026 10:59:41 +0000</pubDate>
     <itunes:duration>309</itunes:duration>
   </item>
+  <item>
+    <title>改一百次不走樣，沒教過也會做：一致性、泛化與自投機解碼</title>
+    <description>Wilson 和 Albee 看年末三個新模型：Qwen-Image-3.5 多輪編輯宣稱百輪像素級一致、Xiaomi-Robotics-2 陌生場景兩百多項任務但完整成功率百分之五十四點二、LLaDA3.0-Air-Preview 自投機解碼加速三點二七倍。結論是二零二七年選模型先問一致性、泛化成功率與加速條件，並附三項可直接跑的測試。
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-03de3142-03cf-4d39-b219-a4a03c939e77.mp3" length="4640612" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-03de3142-03cf-4d39-b219-a4a03c939e77</guid>
+    <pubDate>Wed, 30 Dec 2026 23:02:07 +0000</pubDate>
+    <itunes:duration>288</itunes:duration>
+  </item>
 <itunes:owner><itunes:name>AI Daily with OwlMuse</itunes:name><itunes:email>owl0923@gmail.com</itunes:email></itunes:owner><managingEditor>owl0923@gmail.com (Wilson and Albee)</managingEditor></channel>
 </rss>
