@@ -694,5 +694,15 @@ AI Generated</description>
     <pubDate>Wed, 30 Dec 2026 23:02:07 +0000</pubDate>
     <itunes:duration>288</itunes:duration>
   </item>
+  <item>
+    <title>一個建、一個審，瀏覽器分欄，答案變模型：OpenFactory、Transformers.js 與 Visualize</title>
+    <description>Wilson 和 Albee 看三個把工作搬回本地的工具：OpenFactory 讓一個代理建置、另一個審查、合併前等人決定；Transformers.js 四點四把瀏覽器本機模型的答案、推理與工具呼叫分欄；Visualize 把一句話變成可互動的離線三維模型。結論是選工具先問交付形態與驗證成本，再問模型多強。
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-0d700f45-52a5-4959-8550-bc28164ea26d.mp3" length="4886372" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-0d700f45-52a5-4959-8550-bc28164ea26d</guid>
+    <pubDate>Thu, 31 Dec 2026 03:32:54 +0000</pubDate>
+    <itunes:duration>304</itunes:duration>
+  </item>
 <itunes:owner><itunes:name>AI Daily with OwlMuse</itunes:name><itunes:email>owl0923@gmail.com</itunes:email></itunes:owner><managingEditor>owl0923@gmail.com (Wilson and Albee)</managingEditor></channel>
 </rss>
