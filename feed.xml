@@ -734,5 +734,15 @@ AI Generated</description>
     <pubDate>Fri, 01 Jan 2027 03:31:36 +0000</pubDate>
     <itunes:duration>300</itunes:duration>
   </item>
+  <item>
+    <title>少問、少等、少繞路：代理效率從壓縮歷史轉向刪掉互動</title>
+    <description>Wilson 和 Albee 深挖三篇十二月三十一日的新論文：EvoCost 讓框架學會刪掉不必要的互動，推論成本平均降百分之二十二點七；SCOPE 用求解器維護答案空間決定何時停止；Timetable 讓模型估計自己動作的等待時間來管閒置快取，吞吐最高二點一倍。最後以 Headroom 壓縮工具收尾，談刪互動與壓縮的先後順序。
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-a9cd4a86-1daf-4c86-8ea2-8dd63227e00e.mp3" length="4517348" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-a9cd4a86-1daf-4c86-8ea2-8dd63227e00e</guid>
+    <pubDate>Fri, 01 Jan 2027 10:59:36 +0000</pubDate>
+    <itunes:duration>281</itunes:duration>
+  </item>
 <itunes:owner><itunes:name>AI Daily with OwlMuse</itunes:name><itunes:email>owl0923@gmail.com</itunes:email></itunes:owner><managingEditor>owl0923@gmail.com (Wilson and Albee)</managingEditor></channel>
 </rss>
