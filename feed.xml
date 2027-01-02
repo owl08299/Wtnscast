@@ -764,5 +764,15 @@ AI Generated</description>
     <pubDate>Sat, 02 Jan 2027 03:32:46 +0000</pubDate>
     <itunes:duration>307</itunes:duration>
   </item>
+  <item>
+    <title>關掉開關，資料還是出門：Codex 與 Claude 的兩堂資料邊界課</title>
+    <description>Wilson 和 Albee 深挖跨年兩起隱私事件：OpenAI 桌面版在訓練與分析都關閉時仍送出未提交程式碼，Anthropic 誤把 Claude 對話標題送給防詐供應商 Sift 兩年半。從統一出站出口、供應商資料最小化到把封包納入測試，談工程上如何把資料邊界做成可驗證的機制，並以 Fireworks 上架 Kimi K3.2 Flash 收尾。
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1554904931030798/64d8c83f-34d7-43ef-a8bf-e7601e61ab37/ep-4cfce1df-df64-4adc-918c-d1111329422b.mp3" length="4644452" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-4cfce1df-df64-4adc-918c-d1111329422b</guid>
+    <pubDate>Sat, 02 Jan 2027 10:59:53 +0000</pubDate>
+    <itunes:duration>288</itunes:duration>
+  </item>
 <itunes:owner><itunes:name>AI Daily with OwlMuse</itunes:name><itunes:email>owl0923@gmail.com</itunes:email></itunes:owner><managingEditor>owl0923@gmail.com (Wilson and Albee)</managingEditor></channel>
 </rss>
